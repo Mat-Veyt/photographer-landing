@@ -1,0 +1,23 @@
+# Исходники и референсы — не публикуются
+Photolanding_1.png
+*.psd
+*.ai
+*.fig
+*.sketch
+*.zip
+*.rar
+*.7z
+*.docx
+Ref_*
+reference/
+_source/
+source/
+
+# Локальные настройки и мусор
+.capture.json
+node_modules/
+.env
+.env.*
+*.log
+Thumbs.db
+.DS_Store
